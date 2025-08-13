@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="8.726" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-08-13T04:23:08.936009500Z">
+<testcase classname="Flujo de cotización de seguro" name="Usuario ingresa DNI inválido" time="4.405">
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When ingresa un DNI inválido "0979209000"...................................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".passed
+And permanece en la pantalla de ingresar datos..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de cotización de seguro" name="Usuario deja campos vacíos en datos personales" time="4.2">
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When deja en blanco la casilla para el documento............................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".passed
+And permanece en la pantalla de ingresar datos..............................passed
+]]></system-out>
+</testcase>
+</testsuite>

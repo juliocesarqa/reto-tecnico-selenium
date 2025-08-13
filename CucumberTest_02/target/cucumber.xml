@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="32.825" tests="5" skipped="0" failures="2" errors="0" timestamp="2025-08-13T12:39:59.628498900Z">
+<testcase classname="Flujo de cotización de seguro" name="Usuario ingresa DNI inválido - #1.1" time="14.571">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for visibility of element located by By.id: swal2-content (tried for 10 second(s) with 1000 milliseconds interval)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: driver.version: unknown">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: swal2-content (tried for 10 second(s) with 1000 milliseconds interval)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:265)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.seguroVida.VidaCash.steps.CotizacionStep.se_muestra_un_mensaje_de_error(CotizacionStep.java:62)
+	at ✽.se muestra un mensaje de error "Ingrese un número de documento correcto"(file:///C:/Users/JULIO/Desktop/Test_cucumber/CucumberTest_02/src/test/resources/features/cotizacion.feature:8)
+]]>
+</failure>
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When ingresa un documento invalido"097989599"...............................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".failed
+And permanece en la pantalla de ingresar datos..............................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de cotización de seguro" name="Usuario ingresa DNI inválido - #1.2" time="4.095">
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When ingresa un documento invalido"7655481".................................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".passed
+And permanece en la pantalla de ingresar datos..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de cotización de seguro" name="Usuario ingresa DNI inválido - #1.3" time="4.7">
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When ingresa un documento invalido"001158894510"............................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".passed
+And permanece en la pantalla de ingresar datos..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de cotización de seguro" name="Usuario ingresa DNI inválido - #1.4" time="5.643">
+<failure type="java.lang.AssertionError" message="expected [Ingrese un número de documento correcto] but found [Estamos teniendo problemas para obtener tus datos]">
+<![CDATA[java.lang.AssertionError: expected [Ingrese un número de documento correcto] but found [Estamos teniendo problemas para obtener tus datos]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at com.seguroVida.VidaCash.steps.CotizacionStep.se_muestra_un_mensaje_de_error(CotizacionStep.java:63)
+	at ✽.se muestra un mensaje de error "Ingrese un número de documento correcto"(file:///C:/Users/JULIO/Desktop/Test_cucumber/CucumberTest_02/src/test/resources/features/cotizacion.feature:8)
+]]>
+</failure>
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When ingresa un documento invalido"001158890"...............................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".failed
+And permanece en la pantalla de ingresar datos..............................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de cotización de seguro" name="Usuario deja campos vacíos en datos personales" time="3.706">
+<system-out><![CDATA[
+Given el usuario está en la pantalla de ingreso de inicio...................passed
+When deja en blanco la casilla para el documento............................passed
+And presiona el botón Cotizar...............................................passed
+Then se muestra un mensaje de error "Ingrese un número de documento correcto".passed
+And permanece en la pantalla de ingresar datos..............................passed
+]]></system-out>
+</testcase>
+</testsuite>
